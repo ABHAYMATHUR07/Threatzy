@@ -1,0 +1,26 @@
+# Python
+threatzy-backend/venv/
+threatzy-backend/__pycache__/
+threatzy-backend/*.pyc
+threatzy-backend/.env
+threatzy-backend/.env.local
+threatzy-backend/instance/
+threatzy-backend/.pytest_cache/
+threatzy-backend/keys/*.pem
+*.log
+
+# Android
+threatzy-android/.gradle/
+threatzy-android/.gradle-home/
+threatzy-android/build/
+threatzy-android/app/build/
+threatzy-android/local.properties
+threatzy-android/*.iml
+threatzy-android/.idea/
+*.jks
+*.keystore
+google-services.json
+
+# OS general
+.DS_Store
+Thumbs.db

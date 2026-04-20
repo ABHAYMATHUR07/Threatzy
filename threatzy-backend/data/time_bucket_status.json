@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-04-09T17:58:22.433790+00:00",
+  "buckets": {
+    "6": {
+      "hours": 6,
+      "added": 37785,
+      "removed": 94099,
+      "files": {
+        "delta_add": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\6h\\delta_add.jsonl.gz",
+        "delta_remove": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\6h\\delta_remove.jsonl.gz",
+        "delta_add_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\6h\\delta_add.jsonl.gz.sig",
+        "delta_remove_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\6h\\delta_remove.jsonl.gz.sig"
+      }
+    },
+    "12": {
+      "hours": 12,
+      "added": 37785,
+      "removed": 94099,
+      "files": {
+        "delta_add": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\12h\\delta_add.jsonl.gz",
+        "delta_remove": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\12h\\delta_remove.jsonl.gz",
+        "delta_add_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\12h\\delta_add.jsonl.gz.sig",
+        "delta_remove_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\12h\\delta_remove.jsonl.gz.sig"
+      }
+    },
+    "24": {
+      "hours": 24,
+      "added": 37785,
+      "removed": 94099,
+      "files": {
+        "delta_add": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\24h\\delta_add.jsonl.gz",
+        "delta_remove": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\24h\\delta_remove.jsonl.gz",
+        "delta_add_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\24h\\delta_add.jsonl.gz.sig",
+        "delta_remove_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\24h\\delta_remove.jsonl.gz.sig"
+      }
+    },
+    "72": {
+      "hours": 72,
+      "added": 37785,
+      "removed": 94099,
+      "files": {
+        "delta_add": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\72h\\delta_add.jsonl.gz",
+        "delta_remove": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\time_buckets\\72h\\delta_remove.jsonl.gz",
+        "delta_add_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\72h\\delta_add.jsonl.gz.sig",
+        "delta_remove_sig": "R:\\Final year project\\Android app\\show_backup - Copy(Till Alerts)\\Threatzy_V1\\threatzy-backend\\data\\signatures\\time_buckets\\72h\\delta_remove.jsonl.gz.sig"
+      }
+    }
+  }
+}

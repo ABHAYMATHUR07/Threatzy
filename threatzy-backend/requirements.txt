@@ -1,0 +1,31 @@
+# ── Core ──────────────────────────────────────────────────
+flask>=3.0
+flask-sqlalchemy>=3.1
+sqlalchemy>=2.0
+python-dotenv>=1.0.0
+
+# ── Cryptography ──────────────────────────────────────────
+cryptography>=42.0
+
+# ── Networking / OSINT ────────────────────────────────────
+requests>=2.31
+
+# ── IP/CIDR Utilities ─────────────────────────────────────
+netaddr>=1.2
+
+# ── Rate Limiting ─────────────────────────────────────────
+flask-limiter>=3.5
+
+# ── Scheduling ────────────────────────────────────────────
+apscheduler>=3.10
+
+# ── Redis (optional for MVP) ──────────────────────────────
+redis>=5.0
+
+# ── WSGI Server ───────────────────────────────────────────
+waitress>=2.1
+Paste>=3.7
+
+# ── Testing ───────────────────────────────────────────────
+pytest>=8.0
+pytest-flask>=1.3
